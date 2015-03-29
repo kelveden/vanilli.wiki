@@ -1,20 +1,5 @@
 You can find examples of the API calls in [test/e2e/vanilli-test.js](test/e2e/vanilli-test.js) and [test/unit/vanilli-test.js](test/unit/vanilli-test.js).
 
-## Initialisation
-```js
-var vanilli = require('vanilli').init(config);
-```
-
-Creates a new vanilli instance. Optional configuration values can be specified. All options are
-given below with their default values:
-
-```js
-{
-    logLevel: "error",
-    static: undefined
-}
-```
-
 ## vanilli
 The functions below operate on the vanilli instance itself.
 
