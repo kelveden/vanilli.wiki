@@ -1,7 +1,6 @@
-# API
 You can find examples of the API calls in [test/e2e/vanilli-test.js](test/e2e/vanilli-test.js) and [test/unit/vanilli-test.js](test/unit/vanilli-test.js).
 
-### Initialisation
+## Initialisation
 ```js
 var vanilli = require('vanilli').init(config);
 ```
