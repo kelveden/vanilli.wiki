@@ -133,3 +133,6 @@ details for the response can be specified via the options. The following snippet
 ```
 
 *NOTE*: If a `body` is specified then a `contentType` MUST be specified.
+
+### stub.anyTimes
+If specified (e.g. `onGet("/some/url").respondWith(200).anyTimes()`) the stub will be matched any number of times against incoming requests. Note that, as you would expect, this has NO effect on expectations.
