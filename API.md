@@ -85,12 +85,15 @@ vanilli.clear();
 
 Clears vanilli down of all stubs and expectations.
 
-### vanilli.getCapture
+### vanilli.getCaptures
 ```js
-var captureDetails = vanilli.getCapture(captureId);
+var captureDetails = vanilli.getCaptures(captureId);
 ```
 
-Gets details of the request indicated by the specified captureId. (See `stub.capture`.)
+Gets details of the requests captured against the specified captureId. (See `stub.capture`.)
+
+### vanilli.getCapture
+Legacy version returning just the last capture - use `vanilli.getCaptures` instead.
 
 ## stub
 The functions below operate on an instance of a stub returned by one of the `vanilli.onVERB` functions.
