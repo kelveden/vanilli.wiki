@@ -9,6 +9,12 @@ vanilli.stub(stub1, stub2, ... , stubX);
 ```
 Registers one or more stubs.
 
+### vanilli.stubDefault
+```js
+vanilli.stubDefault(stub1, stub2, ... , stubX);
+```
+Identical to `vanilli.stub` except that it assigns a very high `priority` value to each stub (thus ensuring that the stub(s) ONLY matches if no other stub matches - see below for more info).
+
 ### vanilli.expect
 ```js
 vanilli.expect(stub1, stub2, ... , stubX);
@@ -46,6 +52,7 @@ NOTES:
  * If a `body` is specified then a `contentType` MUST be specified.
  * The `priority` of the stub indicates the precedence of the stub over other stubs matching the same
  request: whichever stub has the lowest priority value "wins". By default a stub has the priority 0.
+ * Note the convenience method `stubDefault` that automatically assigns a very high value to a stub (thus ensuring that it only matches if no other stub matches). 
 
 ### vanilli.onPut
 As for `vanilli.onGet` except that the HTTP method for the stub is PUT.
