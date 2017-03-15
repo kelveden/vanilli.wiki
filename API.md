@@ -45,11 +45,13 @@ snippet illustrates all available options:
         ...
         headerX: <string or RegExp>
     },
-    priority: 0
+    priority: 0,
+    times: 2
 }
 ```
 NOTES:
  * If a `body` is specified then a `contentType` MUST be specified.
+ * The `times` of the stub indicates the maximum number of times the stub will be matched.
  * The `priority` of the stub indicates the precedence of the stub over other stubs matching the same
  request: whichever stub has the lowest priority value "wins". By default a stub has the priority 0.
  * Note the convenience method `stubDefault` that automatically assigns a very high value to a stub (thus ensuring that it only matches if no other stub matches). 
